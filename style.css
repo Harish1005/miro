@@ -1,0 +1,295 @@
+/* Common styles */
+
+*{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+}
+
+body{
+  font-family: "Inter", sans-serif;
+  color: #050038;
+}
+
+a{
+  display: inline;
+  text-decoration: none;
+  color: #050038;
+}
+
+ul{
+  list-style: none;
+  padding: 0;
+}
+
+/* Heading styles */
+
+h1,h2,h3,h4,h5,h6, p{
+  margin: 0px;
+}
+
+h1,h2,h3{
+  font-weight: 700;
+}
+
+h6, p{
+  font-size: 18px;
+}
+
+p{
+  color: rgba(5, 0, 56, 0.6);
+}
+
+@media only screen and (min-width:992px){
+  h1{
+    font-size: 48px;
+  }
+  h2{
+    font-size: 28px;
+  }
+  h3{
+    font-family: 22px;
+  }
+}
+
+@media only screen and (max-width:769px) and (min-width:991px){
+  h1{
+    font-size: 42px;
+  }
+  h2{
+    font-size: 24px;
+  }
+  h3{
+    font-size: 20px;
+  }
+}
+
+@media only screen and (max-width:768px){
+  h1{
+    font-size: 36px;
+  }
+  h2{
+    font-size: 20px;
+  }
+  h3{
+    font-size: 18px;
+  }
+}
+
+/* Button Styles */
+
+.my-pri-btn{
+  background-color: #4262FF;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 25px;
+  color: #FFFFFF;
+}
+
+.my-sec-btn{
+  display: inline-block;
+  background-color: #F1F3FD;
+  padding: 14px 22px;
+  border: none;
+  border-radius: 25px;
+  color: #050038;
+}
+
+.my-btn{
+  display: inline-block;
+  padding: 14px 22px;
+  border: 2px solid #F2F2F2;
+  border-radius: 25px;
+  color: #050038;
+}
+
+/* Padding section */
+
+.home-section,
+.trusted-section,
+.collaborate-section,
+.work-section,
+.connect-section,
+.brain-section,
+.team-section,
+.large-section,
+.best-section,
+.join-section{
+  padding: 100px 0px;
+}
+
+/* Home section */
+
+.home-wrapper > div > div:nth-child(1) > div > div:nth-of-type(1) p{
+  font-size: 14px;
+  color: rgba(5, 0, 56, 0.4);
+}
+
+.home-wrapper > div > div:nth-child(1) > div > div:nth-of-type(1) > input{
+  padding: 12px 28px;
+  border-radius: 25px;
+  border: 1px solid #9B99AF;
+  box-shadow: inset 0px 0px 3px #9B99AF;
+}
+
+.home-wrapper > div > div:nth-child(1) > div > div:nth-of-type(1) > input::placeholder{
+  color: #5F5C80;
+}
+
+.home-wrapper > div > div:nth-child(1) > div > div:nth-of-type(2){
+  background-color: #F5F5F7;
+  border-radius: 10px;
+  width: auto;
+}
+
+.home-wrapper > div > div:nth-child(1) > div > div:nth-of-type(2) p{
+  font-size: 11px;
+}
+
+/* Collaborate section */
+
+.my-font-color{
+  color: #4262FF;
+}
+
+.collaborate-wrapper > div:nth-child(1) > h1 {
+  position: relative;
+  display: inline;
+}
+
+.collaborate-wrapper > div:nth-child(1) > h1 > img {
+  position: absolute;
+  top: -80px;
+  left: 15%;
+}
+
+/* Work section */
+
+
+/* Connect section */
+
+
+/* Banner section */
+
+@media only screen and (min-width:1200px) {
+  .banner-wrapper > div{
+  position: relative;
+}
+
+.banner-wrapper > div  div{
+  position: absolute;
+  left: 55%;
+  top: 35%;
+}
+}
+
+.banner-wrapper > div img{
+  margin-bottom: 30px;
+}
+
+.banner-wrapper p{
+  color: #050038;
+}
+
+/* Team section */
+
+.team-wrapper > div > div > div > div {
+  margin-top: 70px;
+}
+
+/* Large section */
+
+.large-section{
+  background-color: #FFD02F;
+}
+
+.large-section > div > div:nth-child(1) a{
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.large-wrapper p{
+  color: #050038;
+}
+
+/* Best section */
+
+.best-wrapper > div > div > div:nth-child(2) p{
+  font-size: 14px;
+}
+
+.my-outline-btn{
+  border: 2px solid #4262FF;
+  color: #4262FF;
+  padding: 14px 30px;
+  border-radius: 25px;
+}
+
+@media only screen and (min-width:992px){
+  .best-wrapper > div > div:nth-child(1) > div{
+    margin-bottom: 50px;
+  }
+  .best-wrapper > div > div:nth-child(2) > div{
+    margin-bottom: 133px;
+  }
+  .best-wrapper > div > div:nth-child(3) > div{
+    margin-bottom: 105px;
+  }
+}
+
+@media only screen and (max-width:991px) {
+  .best-wrapper > div > div:nth-child(1) > div{
+    margin-bottom: 20px;
+  }
+  .best-wrapper > div > div:nth-child(2) > div{
+    margin-bottom: 20px;
+  }
+  .best-wrapper > div > div:nth-child(3) > div{
+    margin-bottom: 20px;
+  }
+}
+
+/* Join section */
+.join-wrapper{
+  background-color: #050038;
+  color: #FFFFFF;
+  padding: 100px 0px;
+  border-radius: 20px;
+}
+
+
+.join-wrapper p,
+.join-wrapper a{
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 18px;
+}
+
+.join-wrapper a:nth-of-type(1) {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Foote section */
+
+.footer-wrapper h6{
+  font-weight: 700;
+}
+
+.footer-wrapper a{
+  color: #FFFFFF;
+}
+
+.footer-section{
+  background-color: #050038;
+  color: #FFFFFF;
+}
+.footer-wrapper > div:nth-child(1) {
+  padding: 80px 0px;
+  border-bottom: 2px solid #9B99AF;
+}
+
+.footer-wrapper > div:nth-child(1) > div > div > a{
+  
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
